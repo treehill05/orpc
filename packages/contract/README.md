@@ -184,7 +184,7 @@ If you find oRPC valuable and would like to support its development, you can do 
   </tr>
   <tr>
    <td align="center"><a href="https://piscis.dev/?ref=orpc&amp;utm_source=middleapi&amp;utm_medium=sponsor" target="_blank" rel="noopener" title="Alex"><img src="https://avatars.githubusercontent.com/u/326163?u=b245f368bd940cf51d08c0b6bf55f8257f359437&amp;v=4" width="139" alt="Alex"/><br />Alex</a></td>
-   <td align="center"><a href="https://opensource.gubanov.eu/?ref=orpc&amp;utm_source=middleapi&amp;utm_medium=sponsor" target="_blank" rel="noopener" title="Andrey Gubanov"><img src="https://avatars.githubusercontent.com/u/1082083?u=c5f2daf7ebece498e85c83367bb37b4e10e2649d&amp;v=4" width="139" alt="Andrey Gubanov"/><br />Andrey Gubanov</a></td>
+   <td align="center"><a href="https://gubanov.ae/?ref=orpc&amp;utm_source=middleapi&amp;utm_medium=sponsor" target="_blank" rel="noopener" title="Andrey Gubanov"><img src="https://avatars.githubusercontent.com/u/1082083?u=c5f2daf7ebece498e85c83367bb37b4e10e2649d&amp;v=4" width="139" alt="Andrey Gubanov"/><br />Andrey Gubanov</a></td>
   </tr>
 </table>
 

@@ -526,7 +526,7 @@ export const sponsors: JSONSponsor[] = [
     login: 'finom',
     avatar: 'https://avatars.githubusercontent.com/u/1082083?u=c5f2daf7ebece498e85c83367bb37b4e10e2649d&v=4',
     amount: 1,
-    link: 'https://opensource.gubanov.eu/?ref=orpc&utm_source=middleapi&utm_medium=sponsor',
+    link: 'https://gubanov.ae/?ref=orpc&utm_source=middleapi&utm_medium=sponsor',
     createdAt: '2026-05-29T20:29:45Z',
     tierTitle: 'Backer',
     tierLevel: 1,
