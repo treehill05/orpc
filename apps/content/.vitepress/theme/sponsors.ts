@@ -884,14 +884,14 @@ export const sponsors: JSONSponsor[] = [
   {
     name: 'Sam',
     login: 'SSam0419',
-    avatar: 'https://avatars.githubusercontent.com/u/102863520?u=3c89611f549d5070be232eb4532f690c8f2e7a65&v=4',
+    avatar: 'https://avatars.githubusercontent.com/u/102863520?u=ae039ad6a78544f1ac2d382fe0df94530a7ba864&v=4',
     amount: -1,
     link: 'https://lee-sam.com/?ref=orpc&utm_source=middleapi&utm_medium=sponsor',
     createdAt: '2025-11-18T05:36:22Z',
     tierTitle: 'Past Sponsor',
     tierLevel: 0,
     sidebarSize: 'none',
-    sidebarLogo: 'https://avatars.githubusercontent.com/u/102863520?u=3c89611f549d5070be232eb4532f690c8f2e7a65&v=4',
+    sidebarLogo: 'https://avatars.githubusercontent.com/u/102863520?u=ae039ad6a78544f1ac2d382fe0df94530a7ba864&v=4',
   },
   {
     name: 'Chen, Zhi-Yuan',
