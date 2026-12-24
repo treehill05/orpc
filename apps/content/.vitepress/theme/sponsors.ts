@@ -18,6 +18,18 @@ export interface JSONSponsor {
 
 export const sponsors: JSONSponsor[] = [
   {
+    name: 'Databricks Neon',
+    login: 'Neon-Open-Source-Treasury',
+    avatar: 'https://avatars.githubusercontent.com/u/240764688?v=4',
+    amount: 1000,
+    link: 'https://neon.com/programs/open-source?ref=orpc&utm_source=middleapi&utm_medium=sponsor',
+    createdAt: '2026-12-22T19:05:24Z',
+    tierTitle: 'Special Sponsor',
+    tierLevel: 5,
+    sidebarSize: 'none',
+    sidebarLogo: 'https://avatars.githubusercontent.com/u/240764688?v=4',
+  },
+  {
     name: 'ScreenshotOne.com',
     login: 'screenshotone',
     avatar: 'https://avatars.githubusercontent.com/u/97035603?v=4',
@@ -148,18 +160,6 @@ export const sponsors: JSONSponsor[] = [
     tierLevel: 2,
     sidebarSize: 'none',
     sidebarLogo: 'https://avatars.githubusercontent.com/u/12859776?u=644dc1666d0220bc0468eb0de3c56b919f635b16&v=4',
-  },
-  {
-    name: 'Ryota Murakami',
-    login: 'ryota-murakami',
-    avatar: 'https://avatars.githubusercontent.com/u/5501268?u=599389e03340734325726ca3f8f423c021d47d7f&v=4',
-    amount: 10,
-    link: 'https://laststance.io/?ref=orpc&utm_source=middleapi&utm_medium=sponsor',
-    createdAt: '2025-05-13T10:18:05Z',
-    tierTitle: 'Sponsor',
-    tierLevel: 2,
-    sidebarSize: 'none',
-    sidebarLogo: 'https://avatars.githubusercontent.com/u/5501268?u=599389e03340734325726ca3f8f423c021d47d7f&v=4',
   },
   {
     name: 'David Cramer',
@@ -642,6 +642,18 @@ export const sponsors: JSONSponsor[] = [
     sidebarLogo: 'https://avatars.githubusercontent.com/u/2002000?u=505e54608466ab53754f702973687b04c6424c1f&v=4',
   },
   {
+    name: 'Ryota Murakami',
+    login: 'ryota-murakami',
+    avatar: 'https://avatars.githubusercontent.com/u/5501268?u=599389e03340734325726ca3f8f423c021d47d7f&v=4',
+    amount: -1,
+    link: 'https://laststance.io/?ref=orpc&utm_source=middleapi&utm_medium=sponsor',
+    createdAt: '2025-05-13T10:18:05Z',
+    tierTitle: 'Past Sponsor',
+    tierLevel: 0,
+    sidebarSize: 'none',
+    sidebarLogo: 'https://avatars.githubusercontent.com/u/5501268?u=599389e03340734325726ca3f8f423c021d47d7f&v=4',
+  },
+  {
     name: 'ryuz',
     login: 'ryuzdev',
     avatar: 'https://avatars.githubusercontent.com/u/196539378?u=d38374588d219b6748b16406982f6559411466d4&v=4',
@@ -764,14 +776,14 @@ export const sponsors: JSONSponsor[] = [
   {
     name: 'Nelson Lai',
     login: 'nelsonlaidev',
-    avatar: 'https://avatars.githubusercontent.com/u/75498339?u=79b6ce692d3ffb0ef19fa318e9117e1476571d96&v=4',
+    avatar: 'https://avatars.githubusercontent.com/u/75498339?u=34518b61265e856458df924780dff1e8e00fc134&v=4',
     amount: -1,
     link: 'https://nelsonlai.dev/?ref=orpc&utm_source=middleapi&utm_medium=sponsor',
     createdAt: '2025-10-12T11:26:42Z',
     tierTitle: 'Past Sponsor',
     tierLevel: 0,
     sidebarSize: 'none',
-    sidebarLogo: 'https://avatars.githubusercontent.com/u/75498339?u=79b6ce692d3ffb0ef19fa318e9117e1476571d96&v=4',
+    sidebarLogo: 'https://avatars.githubusercontent.com/u/75498339?u=34518b61265e856458df924780dff1e8e00fc134&v=4',
   },
   {
     name: 'Lê Cao Nguyên',
